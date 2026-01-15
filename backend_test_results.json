@@ -1,0 +1,77 @@
+{
+  "summary": {
+    "total_tests": 7,
+    "passed_tests": 6,
+    "failed_tests": 1,
+    "success_rate": 85.71428571428571
+  },
+  "results": [
+    {
+      "test": "Root API Endpoint",
+      "success": true,
+      "details": "Response received with 26 characters",
+      "timestamp": "2026-01-15T06:27:51.235436"
+    },
+    {
+      "test": "Get Channel by Handle (@lets_enterprise)",
+      "success": true,
+      "details": "Response received with 262 characters",
+      "timestamp": "2026-01-15T06:27:51.525915"
+    },
+    {
+      "test": "Channel Response Validation",
+      "success": true,
+      "details": "All required fields present",
+      "timestamp": "2026-01-15T06:27:51.526743"
+    },
+    {
+      "test": "Get Channel Statistics",
+      "success": true,
+      "details": "Response received with 330 characters",
+      "timestamp": "2026-01-15T06:27:51.618308"
+    },
+    {
+      "test": "Stats Response Validation",
+      "success": true,
+      "details": "Subs: 878, Views: 1,996,930, Videos: 356",
+      "timestamp": "2026-01-15T06:27:51.618908"
+    },
+    {
+      "test": "Record Milestone",
+      "success": true,
+      "details": "Response received with 52 characters",
+      "timestamp": "2026-01-15T06:27:51.703144"
+    },
+    {
+      "test": "Milestone Recording Validation",
+      "success": true,
+      "details": "Milestone 1000 recorded",
+      "timestamp": "2026-01-15T06:27:51.703819"
+    },
+    {
+      "test": "Get Channel Milestones",
+      "success": true,
+      "details": "Response received with 200 characters",
+      "timestamp": "2026-01-15T06:27:51.754470"
+    },
+    {
+      "test": "Milestones Response Validation",
+      "success": true,
+      "details": "1 milestones found",
+      "timestamp": "2026-01-15T06:27:51.755240"
+    },
+    {
+      "test": "Invalid Channel Handle",
+      "success": true,
+      "details": "Response received with 31 characters",
+      "timestamp": "2026-01-15T06:27:52.148512"
+    },
+    {
+      "test": "Invalid Channel ID Stats",
+      "success": false,
+      "details": "Expected 404, got 400 - {'detail': '<HttpError 400 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2Csnippet&id=invalid_channel_id_12345&key=AIzaSyAb-kspCtdjoW1d6mz7GBw6Eg28SVw56_E&alt=json returned \"A maximum of one of the following filters may be specified:, <code>id</code>, <code>mySubscribers</code>, <code>categoryId</code>, <code>mine</code>, <code>managedByMe</code>, <code>forUsername</code>.  In case of content owner authentication via the <code>onBehalfOfContentOwner</code> parameter, only the <code>id</code> or <code>managedByMe</code> may be specified.\". Details: \"[{\\'message\\': \\'A maximum of one of the following filters may be specified:, <code>id</code>, <code>mySubscribers</code>, <code>categoryId</code>, <code>mine</code>, <code>managedByMe</code>, <code>forUsername</code>.  In case of content owner authentication via the <code>onBehalfOfContentOwner</code> parameter, only the <code>id</code> or <code>managedByMe</code> may be specified.\\', \\'domain\\': \\'youtube.channel\\', \\'reason\\': \\'invalidCriteria\\'}]\">'}",
+      "timestamp": "2026-01-15T06:27:52.265024"
+    }
+  ],
+  "channel_id": "UCTYlviJaDWV8lZWPhxM9nmw"
+}
