@@ -5,25 +5,25 @@
 @tailwind utilities;
 
 :root {
-    --background: 0 0% 4%;
-    --foreground: 0 0% 98%;
-    --card: 0 0% 7%;
-    --card-foreground: 0 0% 98%;
-    --popover: 0 0% 7%;
-    --popover-foreground: 0 0% 98%;
-    --primary: 0 100% 50%;
-    --primary-foreground: 0 0% 100%;
-    --secondary: 192 100% 58%;
-    --secondary-foreground: 0 0% 9%;
-    --muted: 0 0% 12%;
-    --muted-foreground: 0 0% 63.9%;
-    --accent: 48 100% 51%;
-    --accent-foreground: 0 0% 9%;
+    --background: 0 0% 0%;
+    --foreground: 0 0% 100%;
+    --card: 0 0% 5%;
+    --card-foreground: 0 0% 100%;
+    --popover: 0 0% 5%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 0 0% 100%;
+    --primary-foreground: 0 0% 0%;
+    --secondary: 0 0% 15%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 10%;
+    --muted-foreground: 0 0% 60%;
+    --accent: 0 0% 100%;
+    --accent-foreground: 0 0% 0%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 0 0% 14.9%;
-    --input: 0 0% 14.9%;
-    --ring: 0 100% 50%;
+    --border: 0 0% 20%;
+    --input: 0 0% 15%;
+    --ring: 0 0% 100%;
     --radius: 0.75rem;
 }
 
@@ -32,7 +32,7 @@ body {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    background-color: #0A0A0A;
+    background-color: #000000;
     color: #FFFFFF;
 }
 
@@ -55,25 +55,25 @@ code {
     }
 }
 
-/* Neon glow effects */
-.neon-red {
-    text-shadow: 0 0 10px rgba(255, 0, 0, 0.8), 0 0 20px rgba(255, 0, 0, 0.6), 0 0 30px rgba(255, 0, 0, 0.4);
+/* Brand glow effects - Let's Enterprise Black & White */
+.neon-white {
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.8), 0 0 20px rgba(255, 255, 255, 0.5), 0 0 40px rgba(255, 255, 255, 0.3);
 }
 
-.neon-cyan {
-    text-shadow: 0 0 10px rgba(41, 216, 255, 0.8), 0 0 20px rgba(41, 216, 255, 0.6), 0 0 30px rgba(41, 216, 255, 0.4);
+.neon-gray {
+    text-shadow: 0 0 10px rgba(150, 150, 150, 0.8), 0 0 20px rgba(150, 150, 150, 0.5);
 }
 
 .neon-gold {
-    text-shadow: 0 0 10px rgba(255, 214, 10, 0.8), 0 0 20px rgba(255, 214, 10, 0.6), 0 0 30px rgba(255, 214, 10, 0.4);
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.8), 0 0 20px rgba(255, 215, 0, 0.6), 0 0 30px rgba(255, 215, 0, 0.4);
 }
 
-.glow-border-red {
-    box-shadow: 0 0 20px rgba(255, 0, 0, 0.3), inset 0 0 20px rgba(255, 0, 0, 0.1);
+.glow-border-white {
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.2), inset 0 0 20px rgba(255, 255, 255, 0.05);
 }
 
-.glow-border-cyan {
-    box-shadow: 0 0 20px rgba(41, 216, 255, 0.3), inset 0 0 20px rgba(41, 216, 255, 0.1);
+.glow-border-gray {
+    box-shadow: 0 0 20px rgba(150, 150, 150, 0.2), inset 0 0 15px rgba(150, 150, 150, 0.05);
 }
 
 /* Glass morphism */
