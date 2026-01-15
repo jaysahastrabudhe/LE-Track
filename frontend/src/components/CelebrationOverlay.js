@@ -42,26 +42,16 @@ const CelebrationOverlay = ({ show, milestone, onClose }) => {
           onClick={onClose}
           data-testid="celebration-overlay"
         >
-          {/* Dark overlay */}
-          <div className="absolute inset-0 bg-black/90" />
+          {/* Dark overlay - pure black for brand */}
+          <div className="absolute inset-0 bg-black/95" />
           
-          {/* Fireworks background */}
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 0.3 }}
-            className="absolute inset-0 bg-cover bg-center"
-            style={{
-              backgroundImage: 'url(https://images.unsplash.com/photo-1690471316690-0ebd0f3254e5?crop=entropy&cs=srgb&fm=jpg&q=85)'
-            }}
-          />
-          
-          {/* Confetti */}
+          {/* Confetti - black and white theme */}
           <Confetti
             width={windowSize.width}
             height={windowSize.height}
             numberOfPieces={300}
             recycle={true}
-            colors={['#FF0000', '#FFD60A', '#29D8FF', '#FF9F0A', '#FFFFFF']}
+            colors={['#FFFFFF', '#CCCCCC', '#999999', '#666666', '#FFD700']}
             gravity={0.1}
           />
           
@@ -79,14 +69,14 @@ const CelebrationOverlay = ({ show, milestone, onClose }) => {
               transition={{ duration: 2, repeat: Infinity }}
               className="absolute -left-20 top-0"
             >
-              <PartyPopper size={60} className="text-yellow-400" />
+              <PartyPopper size={60} className="text-white" />
             </motion.div>
             <motion.div
               animate={{ y: [10, -10, 10] }}
               transition={{ duration: 2, repeat: Infinity }}
               className="absolute -right-20 top-0"
             >
-              <Sparkles size={60} className="text-cyan-400" />
+              <Sparkles size={60} className="text-white" />
             </motion.div>
             
             {/* Pizza Image */}
@@ -101,9 +91,9 @@ const CelebrationOverlay = ({ show, milestone, onClose }) => {
               <img
                 src="https://images.unsplash.com/photo-1716745142127-89c75a65aeef?crop=entropy&cs=srgb&fm=jpg&q=85&w=600"
                 alt="Pizza Celebration"
-                className="w-64 h-64 md:w-80 md:h-80 object-cover rounded-full mx-auto shadow-2xl border-4 border-yellow-400"
+                className="w-64 h-64 md:w-80 md:h-80 object-cover rounded-full mx-auto border-4 border-white"
                 style={{
-                  boxShadow: '0 0 60px rgba(255, 159, 10, 0.5), 0 0 100px rgba(255, 59, 48, 0.3)'
+                  boxShadow: '0 0 60px rgba(255, 255, 255, 0.4), 0 0 100px rgba(255, 255, 255, 0.2)'
                 }}
               />
             </motion.div>
@@ -115,20 +105,17 @@ const CelebrationOverlay = ({ show, milestone, onClose }) => {
               transition={{ delay: 0.3 }}
             >
               <div className="flex items-center justify-center gap-4 mb-4">
-                <Pizza className="text-yellow-400 w-10 h-10" />
-                <h1 className="text-4xl md:text-6xl font-black text-white">
+                <Pizza className="text-white w-10 h-10" />
+                <h1 className="text-4xl md:text-6xl font-black text-white neon-white">
                   MILESTONE!
                 </h1>
-                <Pizza className="text-yellow-400 w-10 h-10" />
+                <Pizza className="text-white w-10 h-10" />
               </div>
               
               <motion.p
                 animate={{ scale: [1, 1.1, 1] }}
                 transition={{ duration: 0.5, repeat: Infinity, repeatDelay: 1 }}
-                className="text-6xl md:text-8xl font-mono-numbers text-transparent bg-clip-text"
-                style={{
-                  backgroundImage: 'linear-gradient(135deg, #FF9F0A 0%, #FF3B30 100%)'
-                }}
+                className="text-6xl md:text-8xl font-mono-numbers text-white neon-white"
               >
                 {milestone?.toLocaleString()}
               </motion.p>

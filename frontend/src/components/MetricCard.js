@@ -5,7 +5,6 @@ const AnimatedNumber = ({ value, className }) => {
   const [displayValue, setDisplayValue] = useState(value);
   
   useEffect(() => {
-    // Animate from current to new value
     const start = displayValue;
     const end = value;
     const duration = 1000;
@@ -15,8 +14,6 @@ const AnimatedNumber = ({ value, className }) => {
       const now = Date.now();
       const elapsed = now - startTime;
       const progress = Math.min(elapsed / duration, 1);
-      
-      // Easing function
       const easeOutCubic = 1 - Math.pow(1 - progress, 3);
       const current = Math.round(start + (end - start) * easeOutCubic);
       
@@ -58,28 +55,28 @@ const MetricCard = ({
   title, 
   value, 
   icon: Icon, 
-  color = "red",
+  color = "white",
   subtitle,
   className = ""
 }) => {
   const colorStyles = {
-    red: {
-      glow: "glow-border-red",
-      text: "text-red-500",
-      neon: "neon-red",
-      border: "border-red-500/30",
-      bg: "from-red-500/10 to-transparent"
+    white: {
+      glow: "glow-border-white",
+      text: "text-white",
+      neon: "neon-white",
+      border: "border-white/20",
+      bg: "from-white/5 to-transparent"
     },
-    cyan: {
-      glow: "glow-border-cyan",
-      text: "text-cyan-400",
-      neon: "neon-cyan",
-      border: "border-cyan-400/30",
-      bg: "from-cyan-400/10 to-transparent"
+    gray: {
+      glow: "glow-border-gray",
+      text: "text-zinc-300",
+      neon: "neon-gray",
+      border: "border-zinc-500/20",
+      bg: "from-zinc-500/5 to-transparent"
     }
   };
   
-  const style = colorStyles[color] || colorStyles.red;
+  const style = colorStyles[color] || colorStyles.white;
   
   return (
     <motion.div
@@ -103,7 +100,7 @@ const MetricCard = ({
       {/* Label */}
       <div className="flex items-center gap-3 mb-6">
         {Icon && (
-          <div className={`p-3 rounded-xl bg-white/5 ${style.text}`}>
+          <div className={`p-3 rounded-xl bg-white/10 ${style.text}`}>
             <Icon size={24} />
           </div>
         )}
