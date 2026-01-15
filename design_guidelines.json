@@ -1,0 +1,153 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "E1: The Anti-AI Designer",
+      "archetype": "Archetype 7: Electric & Neon (Streamer Edition)",
+      "core_principles": [
+        "Fusion over Imitation: Mix 'Bloomberg Terminal' density with 'Fortnite' celebration energy.",
+        "Emotion First: The numbers aren't just data; they are dopamine hits.",
+        "Content is King: The 'Count' is the hero. Everything else is supporting cast.",
+        "Contrast: Deepest blacks vs. Neon accents. No mid-greys."
+      ]
+    },
+    "typography": {
+      "font_family": {
+        "headings": "Chivo Mono, monospace",
+        "body": "Inter, sans-serif",
+        "numbers": "Chivo Mono, monospace"
+      },
+      "scale": {
+        "hero_number": "text-8xl md:text-9xl font-black tracking-tighter",
+        "section_title": "text-2xl font-bold uppercase tracking-widest text-muted-foreground",
+        "label": "text-sm font-medium text-muted-foreground uppercase tracking-wider"
+      }
+    },
+    "colors": {
+      "theme": "dark",
+      "palette": {
+        "background": "#0A0A0A",
+        "surface": "#121212",
+        "surface_highlight": "#1E1E1E",
+        "primary": "#FF0000",
+        "primary_glow": "0 0 20px rgba(255, 0, 0, 0.5)",
+        "secondary": "#29D8FF",
+        "secondary_glow": "0 0 20px rgba(41, 216, 255, 0.5)",
+        "accent": "#FFD60A",
+        "text_primary": "#FFFFFF",
+        "text_secondary": "#A1A1AA"
+      },
+      "gradients": {
+        "pizza_splash": "linear-gradient(135deg, #FF9F0A 0%, #FF3B30 100%)",
+        "dark_overlay": "linear-gradient(to bottom, rgba(10,10,10,0) 0%, #0A0A0A 100%)"
+      }
+    },
+    "layout": {
+      "grid_system": "Bento Grid Mode A (The Tetris)",
+      "spacing": "Generous (p-8 to p-12 for containers)",
+      "border_radius": "rounded-xl",
+      "containers": {
+        "dashboard_wrapper": "min-h-screen bg-background text-foreground p-4 md:p-8 flex flex-col gap-8",
+        "metric_card": "relative overflow-hidden rounded-3xl bg-card border border-white/10 p-8 flex flex-col justify-between h-full"
+      }
+    },
+    "components": {
+      "MetricCard": {
+        "description": "A massive card displaying a single metric (Subs/Views).",
+        "style": "Glassmorphism effect (bg-white/5 backdrop-blur-md) with a neon border glow on hover.",
+        "animation": "Numbers must use 'Odometer' effect (framer-motion spring)."
+      },
+      "ProgressBar": {
+        "description": "Visualizes progress to the next 1000 sub milestone.",
+        "style": "Height 8px, rounded-full. Background: surface_highlight. Fill: Gradient (Primary to Accent)."
+      },
+      "CelebrationOverlay": {
+        "description": "Full-screen takeover when milestone is reached.",
+        "style": "Z-index 50. Fixed position. Black background with 90% opacity.",
+        "elements": [
+          "Confetti explosion (react-confetti)",
+          "Pizza Image (Central Hero, scaling up)",
+          "Congratulatory Text (Neon style)"
+        ]
+      }
+    },
+    "assets": {
+      "images": {
+        "pizza_hero": {
+          "url": "https://images.unsplash.com/photo-1716745142127-89c75a65aeef?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwyfHxkZWxpY2lvdXMlMjBwaXp6YSUyMHNwbGFzaCUyMGNlbGVicmF0aW9ufGVufDB8fHx8MTc2ODQ1ODA5M3ww&ixlib=rb-4.1.0&q=85",
+          "alt": "Delicious Pepperoni Pizza Celebration",
+          "usage": "Centerpiece of the celebration overlay"
+        },
+        "fireworks_bg": {
+          "url": "https://images.unsplash.com/photo-1690471316690-0ebd0f3254e5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwyfHxjb25mZXR0aSUyMGV4cGxvc2lvbiUyMGNlbGVicmF0aW9uJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3Njg0NTgwOTZ8MA&ixlib=rb-4.1.0&q=85",
+          "alt": "Fireworks Background",
+          "usage": "Subtle background layer for the celebration overlay (opacity 0.3)"
+        }
+      },
+      "icons": {
+        "library": "lucide-react",
+        "mapping": {
+          "subscribers": "Users",
+          "views": "Eye",
+          "trend_up": "TrendingUp",
+          "pizza": "Pizza"
+        }
+      }
+    },
+    "motion": {
+      "library": "framer-motion",
+      "animations": {
+        "counter_tick": {
+          "type": "spring",
+          "stiffness": 100,
+          "damping": 30
+        },
+        "splash_entrance": {
+          "initial": { "scale": 0, "rotate": -180 },
+          "animate": { "scale": 1, "rotate": 0 },
+          "transition": { "type": "spring", "bounce": 0.5 }
+        }
+      }
+    }
+  },
+  "implementation_steps": [
+    {
+      "step": 1,
+      "description": "Install dependencies: framer-motion, react-confetti, lucide-react",
+      "command": "npm install framer-motion react-confetti lucide-react"
+    },
+    {
+      "step": 2,
+      "description": "Setup Global Styles: Enforce Dark Mode in index.css and add Chivo Mono font via Google Fonts import.",
+      "file": "/app/frontend/src/index.css"
+    },
+    {
+      "step": 3,
+      "description": "Create 'MetricCard' component: Handles the display of large numbers with the 'Odometer' effect.",
+      "path": "/app/frontend/src/components/MetricCard.js"
+    },
+    {
+      "step": 4,
+      "description": "Create 'CelebrationOverlay' component: Handles the Pizza Splash and Confetti logic.",
+      "path": "/app/frontend/src/components/CelebrationOverlay.js"
+    },
+    {
+      "step": 5,
+      "description": "Build Main Dashboard Layout: Use the Bento Grid to arrange the MetricCards.",
+      "path": "/app/frontend/src/App.js"
+    },
+    {
+      "step": 6,
+      "description": "Integrate API Logic: Mock the YouTube API response for now (or connect if keys provided) to trigger the 30s update cycle.",
+      "note": "Ensure the '1000 sub' trigger logic is robust."
+    }
+  ],
+  "universal_guidelines": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Don't make generic centered layouts. Use asymmetry.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur).",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "All interactive elements MUST include data-testid."
+  ]
+}
